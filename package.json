@@ -1,0 +1,29 @@
+{
+  "name": "solarpetrol-token",
+  "version": "1.0.0",
+  "description": "SolarPetrol Token - Educational cryptocurrency prototype linked to solar energy and petroleum",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy:local": "hardhat run deploy-example.js --network localhost",
+    "deploy:sepolia": "hardhat run deploy-example.js --network sepolia",
+    "node": "hardhat node"
+  },
+  "keywords": [
+    "cryptocurrency",
+    "blockchain",
+    "ethereum",
+    "erc20",
+    "solar",
+    "energy",
+    "petroleum"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {}
+}
